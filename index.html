@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snack Bucket - Lord Pizza In Town</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Top Banner (Editable) -->
+    <div id="offer-banner" class="offer-banner">
+        <span>🎉 Free Home Delivery on orders above Rs. 1000! 🎉</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="Snack Bucket Logo" class="logo" id="header-logo">
+                <h1 class="brand-text">Snack Bucket</h1>
+            </div>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+
+            <div class="nav-icons">
+                <a href="tel:+923000000000" id="nav-phone" class="icon-btn" title="Call Us"><i
+                        class="fas fa-phone"></i></a>
+                <button id="cart-btn" class="icon-btn cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="tagline">Lord Pizza In Town</h2>
+            <h1 class="hero-title">Experience the Best Fast Food in Faisalabad</h1>
+            <p class="hero-location"><i class="fas fa-map-marker-alt"></i> Awan Chowk, G.M Abad, Faisalabad</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#about" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-watermark">
+            <img src="images/logo.png" alt="Watermark" id="hero-watermark-img">
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left;">Welcome to Snack Bucket</h2>
+                <h3 style="color: var(--text-main); margin-bottom: 20px;">Lord Pizza In Town</h3>
+                <p>Welcome to Snack Bucket, Faisalabad's premier destination for mouth-watering fast food! Located
+                    conveniently at Awan Chowk, G.M Abad, we pride ourselves on delivering the most delicious and
+                    high-quality meals straight to your table.</p>
+                <br>
+                <p>From our signature loaded pizzas with melting cheese, to our crispy zinger burgers and perfectly
+                    spiced shawarmas, every item is crafted with love and the finest ingredients. Whether you want to
+                    dine securely or have it delivered right to your doorstep, Snack Bucket is here to satisfy your
+                    cravings.</p>
+                <div style="margin-top: 30px;">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="images/logo.png" alt="Snack Bucket About"
+                    style="width: 100%; max-width: 400px; border-radius: 20px; box-shadow: 0 10px 30px rgba(230,57,70,0.2);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">Our Delicious Menu</h2>
+
+        <!-- Category Filter -->
+        <div class="category-filters" id="category-filters">
+            <!-- Categories will be injected here via JS -->
+            <!-- <button class="cat-btn active" data-cat="all">All</button> -->
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-grid">
+            <!-- Menu items will be injected here via JS -->
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="reviews-grid" id="reviews-grid">
+            <!-- Reviews will be injected here via JS -->
+        </div>
+    </section>
+
+    <!-- Cart Sidebar Modal -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Order</h2>
+            <button id="close-cart" class="close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be injected here -->
+            <div class="empty-cart-msg">Your cart is empty!</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">Rs. 0</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-primary btn-block">Proceed to Checkout</button>
+        </div>
+    </aside>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="checkout-content">
+            <button id="close-checkout" class="close-btn"><i class="fas fa-times"></i></button>
+            <h2>Checkout</h2>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="cust-name" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="cust-phone" required>
+                </div>
+                <div class="form-group">
+                    <label>Delivery Address</label>
+                    <textarea id="cust-address" rows="3" required></textarea>
+                </div>
+                <div class="checkout-actions">
+                    <button type="button" id="btn-cod" class="btn btn-secondary"><i class="fas fa-truck"></i> Cash on
+                        Delivery</button>
+                    <button type="button" id="btn-whatsapp" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i>
+                        Order via WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="floating-whatsapp" id="floating-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Footer Logo" id="footer-logo">
+                <h3>Snack Bucket</h3>
+                <p>Lord Pizza In Town</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="admin.html">Admin Login</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p id="footer-address"><i class="fas fa-map-marker-alt"></i> Awan Chowk, G.M Abad</p>
+                <p id="footer-phone"><i class="fas fa-phone"></i> +92 300 0000000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Snack Bucket - Live Kitchen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="javascript/data.js"></script>
+    <script src="javascript/app.js"></script>
+</body>
+
+</html>
